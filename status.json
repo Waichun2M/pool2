@@ -1,56 +1,57 @@
 {
-  "updated_at_utc": "2026-12-22T23:24:05Z",
+  "updated_at_utc": "2026-12-23T06:20:20Z",
   "sources_total": 23,
   "sources_ok": 22,
   "sources_failed": [
     "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt"
   ],
-  "links_raw": 42669,
-  "links_deduped": 21946,
+  "links_raw": 42504,
+  "links_deduped": 22121,
   "classified_by_name": {
-    "US": 3888,
-    "JP": 295,
+    "US": 3878,
+    "JP": 301,
     "KR": 146,
     "TW": 92
   },
   "classified_by_geo": {
-    "US": 666,
-    "JP": 10,
+    "US": 539,
+    "JP": 6,
     "KR": 10,
-    "TW": 3
+    "TW": 1
   },
-  "candidates_target": 5110,
-  "tested": 5110,
+  "candidates_target": 4973,
+  "tested": 4973,
   "alive": {
-    "US": 2660,
-    "JP": 110,
-    "KR": 43,
-    "TW": 22
+    "US": 2524,
+    "JP": 148,
+    "KR": 47,
+    "TW": 23
   },
   "final": {
-    "US": 178,
+    "US": 171,
     "JP": 0,
     "KR": 0,
     "TW": 0,
-    "total": 178
+    "total": 171
   },
   "nodes_txt_updated": true,
   "note": "nodes.txt updated",
   "real_test": "ok",
   "real_tested": 1200,
   "real_alive": {
-    "US": 178,
+    "US": 171,
     "JP": 0,
     "KR": 0,
     "TW": 0
   },
   "real_tested_by_exit": {
-    "DE": 4,
-    "US": 178,
+    "DE": 1,
+    "TH": 1,
+    "US": 171,
     "AU": 1,
-    "NL": 1,
-    "CA": 2
+    "NL": 2,
+    "TR": 1
   },
-  "exit_mismatch_dropped": 8,
-  "exit_unverified_dropped": 6
+  "exit_mismatch_dropped": 6,
+  "exit_unverified_dropped": 4
 }
